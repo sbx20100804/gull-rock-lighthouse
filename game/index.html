@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Gull Rock — a point and click adventure</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage" aria-label="The Last Light of Gull Rock">
+  <canvas id="scene" width="1280" height="720"></canvas>
+  <div id="hotspots"></div>
+  <div id="scene-label"></div>
+  <div id="tooltip" hidden></div>
+  <div id="dialogue" hidden>
+    <div id="speaker"></div>
+    <div id="line"></div>
+    <div id="continue">click to continue &#9656;</div>
+  </div>
+  <div id="inventory" aria-label="Inventory">
+    <div id="inv-title">PACK</div>
+    <div id="inv-slots"></div>
+    <div id="inv-hint">click an item, then click where to use it</div>
+  </div>
+  <div id="topbar">
+    <button id="sound-btn" type="button" title="Sound on/off (M)">&#9834; Sound: on</button>
+    <button id="hint-btn" type="button" title="Ask Pip for a hint (H)">? Hint</button>
+    <button id="restart-btn" type="button" title="Restart the night (R)">&#8635; Restart</button>
+  </div>
+  <div id="objective"></div>
+  <div id="overlay" hidden>
+    <div id="overlay-card">
+      <div id="overlay-title"></div>
+      <div id="overlay-text"></div>
+      <div id="overlay-stats"></div>
+      <button id="overlay-btn" type="button"></button>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
